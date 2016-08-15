@@ -1,3 +1,0 @@
-# Non-Linear Predictors
-
-Not every predictor variable will contribute linearly to your outcomes. To take a contrived example, `radius` does not contribute linearly to `area` in a circle. In cases like this, you will want to transform your data so that your predictors make linear contributions to your outcomes. For this example, you should square `radius` and then regress it against `area`. You'll find that your y-intercept becomes 0, your coefficient on `radius^2` is 3.1415..., and your fit is perfect.
